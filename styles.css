@@ -1,0 +1,29 @@
+#menu{
+    background-color: #0866ff !important; 
+}
+
+.navbar-brand{
+    font-weight: bold !important;
+    color: white !important;
+}
+
+#formulario{
+    padding: 40px;
+    box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.2);
+    
+}
+
+#archivo{
+    border: 2px solid black;
+}
+
+#contenedor_cards{
+    padding : 40px;
+    display : flex;
+    gap: 40px;
+}
+
+.cambiar_color{
+    color: red;
+}
+

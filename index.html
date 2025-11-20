@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="styles.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar bg-body-tertiary" id="menu">
+            <div class="container-fluid">
+                <span class="navbar-brand mb-0 h1" id="titulo_pagina">Red Social</span>
+            </div>
+        </nav>
+    </header>
+
+    <div class="d-flex justify-content-center mt-5">  
+        <form id="formulario">
+            <div class="mb-3">
+                <h5>Publica aquí</h5>
+                <label for="text" class="form-label">Título</label>
+                <div id="textHelp" class="form-text">Ingresa el título de tu publicación.</div>
+                <input type="text" class="form-control" id="titulo_publicacion">
+            </div>
+            <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label">Descripción</label>
+                <div id="textHelp" class="form-text">Ingresa la descripción de tu publicación.</div>
+                <textarea class="form-control" id="descripcion_publicacion" rows="3"></textarea>
+            </div>
+            <div class="mb-3 form-img">
+                <div id="textHelp" class="form-text">Carga tu imagen aquí.</div>
+                <input class="form-control" type="file" accept="image" id="archivo">
+            </div>
+            <div class="alert alert-danger" role="alert" style= "display:none"></div>
+            <button type="submit" class="btn btn-primary" id="boton_publicar">Publicar</button>
+        </form>
+    </div>
+    
+    <div class="container mt-5" id = "contenedor_cards">
+
+    </div>
+
+  <script src="script.js"></script>  
+</body>
+</html>
